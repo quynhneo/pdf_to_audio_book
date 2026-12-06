@@ -1,0 +1,18 @@
+# Book-specific artifacts: PDFs, OCR/TTS caches, generated audio, logs, per-book configs.
+# These are inputs/outputs of the tool (often copyrighted), not part of it.
+/books/
+*.pdf
+*.mp3
+
+# Python
+.venv/
+__pycache__/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

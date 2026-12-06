@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdf-to-audio-book"
+version = "0.1.0"
+description = "Convert PDF books (including scanned ones, via OCR) to chapter-split MP3 audiobooks with neural voices"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["pdf", "audiobook", "tts", "ocr", "edge-tts", "vietnamese"]
+dependencies = [
+    "PyMuPDF>=1.23",
+    "edge-tts>=6.1",
+    "pyobjc-framework-Vision>=10; sys_platform == 'darwin'",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "pyflakes"]
+
+[project.scripts]
+pdf-to-audiobook = "pdf_to_audio_book.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

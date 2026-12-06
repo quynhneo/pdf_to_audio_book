@@ -1,0 +1,7 @@
+{
+  "source": "https://example.com/path/to/book.pdf",
+  "language": "vi",
+  "voice": "vi-VN-NamMinhNeural",
+  "by_chapter": true,
+  "pages": "5-275"
+}
