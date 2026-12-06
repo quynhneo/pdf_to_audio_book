@@ -1,5 +1,8 @@
 # pdf_to_audio_book
 
+[![tests](https://github.com/quynhneo/pdf_to_audio_book/actions/workflows/tests.yml/badge.svg)](https://github.com/quynhneo/pdf_to_audio_book/actions/workflows/tests.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 Turn a PDF book into chapter-split **MP3 audiobooks** — including **scanned** PDFs (via OCR) and books
 that exist only as an online flipbook. One command, resumable, runs unattended.
 
@@ -119,6 +122,8 @@ books/          YOUR book artifacts — git-ignored, never committed
   guarantees and could change. Use it only for content you are allowed to convert, for personal use.
 
 ## Development
+
+See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ```bash
 .venv/bin/pip install -e ".[dev]" && .venv/bin/python -m pytest

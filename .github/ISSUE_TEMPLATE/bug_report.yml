@@ -1,0 +1,28 @@
+name: Bug report
+description: Something converted wrongly or failed
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you run, what did you expect, what did you get?
+    validations:
+      required: true
+  - type: textarea
+    id: cmd
+    attributes:
+      label: Command and options
+      placeholder: pdf-to-audiobook book.pdf -l vi --by-chapter
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log / extracted text
+      description: Relevant lines from books/<name>/<name>.log, or a short snippet of the wrong text. Please do not attach copyrighted books.
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      placeholder: macOS 14, Python 3.12, pdf-to-audiobook 0.1.0

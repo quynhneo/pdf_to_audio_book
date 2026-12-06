@@ -1,0 +1,15 @@
+name: Feature request / new language
+description: Suggest an improvement or ask for a language profile
+labels: [enhancement]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What would you like?
+    validations:
+      required: true
+  - type: input
+    id: lang
+    attributes:
+      label: Language (if asking for a new language)
+      placeholder: "e.g. French - chapter word 'Chapitre', voice fr-FR-DeniseNeural"
