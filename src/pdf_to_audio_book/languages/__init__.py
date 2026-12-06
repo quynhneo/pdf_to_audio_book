@@ -6,6 +6,7 @@ add a module here that builds a `Language` and calls `register()` (see `vi.py` a
 """
 from __future__ import annotations
 
+import importlib
 import re
 import unicodedata
 from dataclasses import dataclass, field
@@ -71,4 +72,5 @@ def available_languages() -> Tuple[str, ...]:
     return tuple(sorted(_REGISTRY))
 
 
-from . import en, vi  # noqa: E402,F401  (import for registration side effects)
+for _module in ("en", "vi"):  # importing registers each profile
+    importlib.import_module(f".{_module}", __name__)

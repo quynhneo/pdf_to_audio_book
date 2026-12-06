@@ -9,6 +9,7 @@ the bottom-left, cached one JSON file per page so interrupted runs resume.
 """
 from __future__ import annotations
 
+import importlib
 import json
 import re
 import sys
@@ -24,7 +25,7 @@ def require_backend() -> None:
         raise FatalError("Built-in OCR uses the macOS Vision framework. On other systems run "
                          "`ocrmypdf -l <lang> in.pdf out.pdf` first and convert the result.")
     try:
-        import Vision  # noqa: F401
+        importlib.import_module("Vision")
     except ImportError:
         raise FatalError("OCR needs pyobjc: pip install pyobjc-framework-Vision") from None
 
