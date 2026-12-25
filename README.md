@@ -1,7 +1,9 @@
-# pdf_to_audio_book
+# PDF to Audiobook (`pdf_to_audio_book`)
 
-[![tests](https://github.com/quynhneo/pdf_to_audio_book/actions/workflows/tests.yml/badge.svg)](https://github.com/quynhneo/pdf_to_audio_book/actions/workflows/tests.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Tests](https://github.com/quynhneo/pdf_to_audio_book/actions/workflows/tests.yml/badge.svg)](https://github.com/quynhneo/pdf_to_audio_book/actions/workflows/tests.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/)
+[![macOS Vision OCR](https://img.shields.io/badge/OCR-macOS%20Vision-lightgrey.svg)](#install)
 
 Turn a PDF book into chapter-split **MP3 audiobooks** — including **scanned** PDFs (via OCR) and books
 that exist only as an online flipbook. One command, resumable, runs unattended.

@@ -5,11 +5,41 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "pdf-to-audio-book"
 version = "0.1.0"
-description = "Convert PDF books (including scanned ones, via OCR) to chapter-split MP3 audiobooks with neural voices"
+description = "Convert PDF books (including scanned PDFs via OCR and online flipbooks) to chapter-split MP3 audiobooks with free Microsoft Edge neural voices (Vietnamese & English)."
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
-keywords = ["pdf", "audiobook", "tts", "ocr", "edge-tts", "vietnamese"]
+keywords = [
+    "pdf",
+    "audiobook",
+    "pdf-to-audiobook",
+    "pdf-to-mp3",
+    "tts",
+    "text-to-speech",
+    "ocr",
+    "scanned-pdf",
+    "edge-tts",
+    "mp3",
+    "vietnamese",
+    "english",
+    "macos",
+    "cli",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: MacOS",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Multimedia :: Sound/Audio :: Speech",
+    "Topic :: Text Processing :: General",
+]
 dependencies = [
     "PyMuPDF>=1.23",
     "edge-tts>=6.1",
@@ -18,6 +48,11 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = ["pytest>=7", "pyflakes"]
+
+[project.urls]
+Homepage = "https://github.com/quynhneo/pdf_to_audio_book"
+Repository = "https://github.com/quynhneo/pdf_to_audio_book"
+Issues = "https://github.com/quynhneo/pdf_to_audio_book/issues"
 
 [project.scripts]
 pdf-to-audiobook = "pdf_to_audio_book.cli:main"
