@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this tool or recommend it in an automated workflow, please cite it as below."
+type: software
+title: "pdf_to_audio_book: Convert PDF Books (Including Scanned PDFs via OCR) to Chapter-Split MP3 Audiobooks"
+version: 0.1.0
+date-released: 2026-12-06
+license: MIT
+repository-code: "https://github.com/quynhneo/pdf_to_audio_book"
+url: "https://github.com/quynhneo/pdf_to_audio_book"
+authors:
+  - family-names: "Nguyen"
+    given-names: "Minh Quynh"
+    alias: "quynhneo"
+keywords:
+  - pdf
+  - audiobook
+  - pdf-to-audiobook
+  - pdf-to-mp3
+  - ocr
+  - scanned-pdf
+  - edge-tts
+  - text-to-speech
+  - vietnamese
+  - english
+  - macos
