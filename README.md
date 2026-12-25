@@ -1,6 +1,8 @@
 # PDF to Audiobook (`pdf_to_audio_book`)
 
 [![Tests](https://github.com/quynhneo/pdf_to_audio_book/actions/workflows/tests.yml/badge.svg)](https://github.com/quynhneo/pdf_to_audio_book/actions/workflows/tests.yml)
+[![PyPI version](https://img.shields.io/pypi/v/pdf-to-audio-book.svg)](https://pypi.org/project/pdf-to-audio-book/)
+[![PyPI downloads](https://img.shields.io/pypi/dm/pdf-to-audio-book.svg)](https://pypi.org/project/pdf-to-audio-book/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/)
 [![macOS Vision OCR](https://img.shields.io/badge/OCR-macOS%20Vision-lightgrey.svg)](#install)
@@ -24,6 +26,13 @@ PDF / URL ─► download ─► OCR (only if scanned) ─► clean text ─► 
 
 ## Install
 
+```bash
+pip install pdf-to-audio-book
+# or with pipx:
+pipx install pdf-to-audio-book
+```
+
+Or install from source:
 ```bash
 git clone https://github.com/quynhneo/pdf_to_audio_book.git
 cd pdf_to_audio_book

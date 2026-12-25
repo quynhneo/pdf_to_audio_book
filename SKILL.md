@@ -12,7 +12,7 @@ Use this tool when a user wants to convert a text PDF, scanned PDF (automaticall
 
 ## Install
 ```bash
-pip install git+https://github.com/quynhneo/pdf_to_audio_book.git
+pip install pdf-to-audio-book
 ```
 
 ## Common Commands
